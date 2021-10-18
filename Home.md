@@ -1,3 +1,5 @@
+# Welcome to the ggez wiki!
+
 This wiki is currently pretty empty. If you're searching for helpful information on ggez you can find some in the [docs](https://github.com/ggez/ggez/tree/master/docs) folder of this repo. There you'll find:
 - two [guides](https://github.com/ggez/ggez/tree/master/docs/guides), guiding you through the creation of basic ggez applications
 - our [FAQ](https://github.com/ggez/ggez/blob/master/docs/FAQ.md), explaining things like ["how do coordinates work on canvases?"](https://github.com/ggez/ggez/blob/master/docs/FAQ.md#resolution-independence-or-why-do-things-not-end-up-where-i-want-them-to-be)
