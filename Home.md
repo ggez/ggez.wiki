@@ -7,3 +7,5 @@ This wiki is currently pretty empty. If you're searching for helpful information
 - and also [a list of projects using ggez](https://github.com/ggez/ggez/blob/master/docs/Projects.md) (feel free to start a PR if you want to be included ;) )
 
 Remember to also check out our [examples](https://github.com/ggez/ggez/tree/master/examples). We try to cover all central parts of ggez there, so they're a good resource for both starting with ggez as well as finding answers on how some particular functionality actually works.
+
+And, of course, use our [API docs](https://docs.rs/ggez) for reference whenever necessary. Many design choices are documented there.
